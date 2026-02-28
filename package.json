@@ -1,0 +1,29 @@
+{
+  "name": "taint-trail",
+  "version": "1.0.0",
+  "description": "AST-based taint analysis for Node.js/Express applications. Traces user input from HTTP request sources to dangerous sinks.",
+  "main": "lib/index.js",
+  "bin": {
+    "taint-trail": "./bin/taint-trail.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "scan": "node bin/taint-trail.js"
+  },
+  "keywords": [
+    "security",
+    "sast",
+    "taint-analysis",
+    "static-analysis",
+    "express",
+    "node",
+    "vulnerability-scanner"
+  ],
+  "author": "rayforestnut-coder",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "glob": "^10.3.0"
+  }
+}
